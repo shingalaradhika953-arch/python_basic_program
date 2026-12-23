@@ -43,7 +43,9 @@ print("Area =", length * width)
 
 
 # 8. Positive or Negative
+
 num = int(input("Enter a number: "))
+
 if num > 0:
     print("Positive Number")
 elif num < 0:
@@ -53,6 +55,10 @@ else:
 
 
 # 9. Average of Two Numbers
+
 a = float(input("Enter first number: "))
 b = float(input("Enter second number: "))
-print("Average =", (a + b) / 2)
+
+average = (a + b) / 2
+
+print("Average =", average)
