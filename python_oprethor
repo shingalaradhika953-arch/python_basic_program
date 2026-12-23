@@ -1,0 +1,73 @@
+# 1. Calculate Remainder of Two Numbers
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+print("Remainder =", a % b)
+
+
+# 2. Check Even or Odd
+num = int(input("Enter a number: "))
+if num % 2 == 0:
+    print("Even Number")
+else:
+    print("Odd Number")
+
+
+# 3. Find Larger Number
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+if a > b:
+    print("Larger number =", a)
+else:
+    print("Larger number =", b)
+
+
+# 4. Calculate Square and Cube
+num = int(input("Enter a number: "))
+print("Square =", num ** 2)
+print("Cube =", num ** 3)
+
+
+# 5. Check Two Numbers Equal
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+if a == b:
+    print("Both numbers are equal")
+else:
+    print("Numbers are not equal")
+
+
+# 6. Check Both Numbers are Positive
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+print(a > 0 and b > 0)
+
+
+# 7. Convert Float to Integer
+num = float(input("Enter a float number: "))
+result = int(num)
+print("Integer =", result)
+
+
+# 8. Convert String to Integer and Multiply by 10
+num = input("Enter a number: ")
+result = int(num) * 10
+print("Result =", result)
+
+
+# 9. Use AND and OR Operators
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+if (a > 0 and b > 0) or (a == 0 or b == 0):
+    print("Condition is True")
+else:
+    print("Condition is False")
+
+
+# 10. Print Quotient and Remainder
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+if b != 0:
+    print("Quotient =", a // b)
+    print("Remainder =", a % b)
+else:
+    print("Cannot divide by zero")
