@@ -1,0 +1,120 @@
+
+# STRING PROGRAMS
+
+# 1. Print Length of String
+text = input("Enter a string: ")
+print("Length =", len(text))
+
+
+# 2. Convert Sentence to Lowercase
+sentence = input("Enter a sentence: ")
+print("Lowercase =", sentence.lower())
+
+
+# 3. Replace Spaces with Underscores
+text = input("Enter a string: ")
+print("Result =", text.replace(" ", "_"))
+
+
+# 4. Extract First and Last Character
+text = input("Enter a string: ")
+print("First character =", text[0])
+print("Last character =", text[-1])
+
+
+# 5. Reverse a String Using Slicing
+text = input("Enter a string: ")
+print("Reverse =", text[::-1])
+
+
+# 6. Count Occurrences of a Letter
+text = input("Enter a string: ")
+letter = input("Enter a letter: ")
+print("Count =", text.count(letter))
+
+
+# 7. Check Word Present in Sentence
+sentence = input("Enter a sentence: ")
+word = input("Enter a word: ")
+
+if word in sentence:
+    print("Word is present")
+else:
+    print("Word is not present")
+
+
+# 8. Print Name and Age Using f-string
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+print(f"My name is {name} and my age is {age}")
+
+
+# 9. Remove Extra Spaces
+text = input("Enter a string: ")
+print("Result =", text.strip())
+
+
+# 10. Join List of Words Using -
+words = ["Python", "Java", "Kotlin", "PHP"]
+result = "-".join(words)
+print("Result =", result)
+
+
+# LIST PROGRAMS
+
+
+# 11. Create List of 5 Favorite Movies
+movies = ["Dangal", "3 Idiots", "Pathaan", "Jawan", "KGF"]
+print("Movies =", movies)
+
+
+# 12. Add a New Movie
+movies = ["Dangal", "3 Idiots", "Pathaan"]
+movies.append("Jawan")
+print("Updated Movies =", movies)
+
+
+# 13. Remove First Movie
+movies = ["Dangal", "3 Idiots", "Pathaan"]
+movies.pop(0)
+print("Updated Movies =", movies)
+
+
+# 14. Sort Numbers in Ascending Order
+numbers = [50, 20, 40, 10, 30]
+numbers.sort()
+print("Ascending Order =", numbers)
+
+
+# 15. Reverse a List
+numbers = [10, 20, 30, 40, 50]
+numbers.reverse()
+print("Reversed List =", numbers)
+
+
+# 16. Find Largest Number in a List
+numbers = [10, 50, 30, 80, 20]
+print("Largest Number =", max(numbers))
+
+
+# 17. Merge Two Lists
+list1 = [10, 20, 30]
+list2 = [40, 50, 60]
+result = list1 + list2
+print("Merged List =", result)
+
+
+# 18. Access Last Element Without Index Number
+numbers = [10, 20, 30, 40, 50]
+last_element = numbers.pop()
+print("Last Element =", last_element)
+
+
+# 19. Create Nested List and Access Inner Element
+nested_list = [[10, 20], [30, 40], [50, 60]]
+print("Inner Element =", nested_list[1][0])
+
+
+# 20. Count Occurrences of an Element
+numbers = [10, 20, 10, 30, 10, 40]
+print("Count of 10 =", numbers.count(10))
